@@ -379,12 +379,6 @@ object detection, and image classification.
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=iamakash-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamakash-ai&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=iamakash-ai&theme=tokyonight&hide_border=true" width="70%"/>
