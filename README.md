@@ -393,40 +393,6 @@ object detection, and image classification.
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iamakash-ai&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=iamakash-ai&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=1"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamakash-ai/iamakash-ai/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamakash-ai/iamakash-ai/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/iamakash-ai/iamakash-ai/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
-
----
-
 ## 🎯 Professional Vision
 
 <div align="center">
